@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio and learning journey webpage built with semantic HTML and CSS.">
+    <title>Safa Hisham | Personal Portfolio</title>
+
+    <!-- Google Font: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="icon" href="assets/images/profile.jpg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <a href="#top" class="logo"><img src="assets/images/profile.jpg" alt="Safa Hisham logo"><span>Safa Hisham</span></a>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#goals">Goals</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#resources">Resources</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Header Section -->
+    <header class="hero" id="top">
+        <div class="hero-content">
+            <div class="avatar-wrap">
+                <img class="avatar" src="assets/images/profile.jpg" alt="Profile picture of Safa Hisham">
+                <span class="badge">Available for Work</span>
+            </div>
+            <h1>Safa Hisham</h1>
+            <p class="tagline">Aspiring web developer and tech enthusiast exploring modern  software engineering.</p>
+            <a href="#contact" class="btn">Contact Me</a>
+            <a href="#projects" class="btn btn-outline">View Projects</a>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main>
+
+        <!-- About Me Section -->
+        <section id="about">
+            <h2>About Me</h2>
+            <div class="card clearfix">
+                <img class="about-photo" src="assets/images/profile.jpg" alt="Safa Hisham">
+                <p>I am a passionate student and lifelong learner interested in software development and frontend technologies. I enjoy building clean, accessible web pages and continuously expanding my technical skill set.</p>
+                <p>Right now I am focused on styling the web with CSS and turning plain HTML into designs I am proud of.</p>
+            </div>
+        </section>
+
+        <!-- Current Skills -->
+        <section id="skills">
+            <h2>My Skills</h2>
+            <div class="card">
+                <ul class="skills-list">
+                    <li>HTML Semantic Structure</li>
+                    <li>CSS Styling (learning)</li>
+                    <li>Problem Solving &amp; Logic</li>
+                    <li>JS basics</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Learning Goals -->
+        <section id="goals">
+            <h2>My Learning Goals</h2>
+            <div class="card">
+                <ol class="goals-list">
+                    <li>Master CSS layouts</li>
+                    <li>Learn JavaScript for interactive web applications</li>
+                    <li>Build projects using React framework</li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects">
+            <h2>Projects</h2>
+            <div class="projects-grid">
+                <article class="card project-card">
+                    <h3>Personal Portfolio Website</h3>
+                    <p>The website you are looking at: built with semantic HTML and styled with my own CSS design system.</p>
+                    <span class="tag">HTML</span>
+                    <span class="tag">CSS</span>
+                </article>
+                <article class="card project-card">
+                    <h3>React Project</h3>
+                    <p>Coming soon. My next goal is to build a small app with the React framework.</p>
+                    <span class="tag">React</span>
+                    <span class="tag">JavaScript</span>
+                </article>
+            </div>
+        </section>
+
+        <!-- Useful Resources -->
+        <section id="resources">
+            <h2>Useful Resources</h2>
+            <div class="card">
+                <p>Here are some helpful websites I use for learning:</p>
+                <ul class="resource-list">
+                    <li><a href="https://developer.mozilla.org" target="_blank" rel="noopener">MDN Web Docs</a></li>
+                    <li><a href="https://www.w3schools.com" target="_blank" rel="noopener">W3Schools Tutorials</a></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Favorite Resource Image -->
+        <section id="favorite">
+            <h2>My Favorite Resource</h2>
+            <div class="card">
+                <p>MDN Web Docs is my go-to reference for all web development documentation.</p>
+                <figure>
+                    <img src="https://developer.mozilla.org/mdn-social-share.png" alt="MDN Web Docs official logo and branding graphic" width="400">
+                    <figcaption>MDN Web Docs branding graphic</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact">
+            <h2>Contact</h2>
+            <p class="section-intro">Want to work together or just say hi? Reach out through any of these:</p>
+            <div class="contact-grid">
+                <a class="card contact-card" href="tel:+201033588211">
+                    <span class="contact-label">Phone</span>
+                    <span class="contact-value">+20 1033588211</span>
+                </a>
+                <a class="card contact-card" href="mailto:safa.hishamm@gmail.com">
+                    <span class="contact-label">Email</span>
+                    <span class="contact-value">safa.hishamm@gmail.com</span>
+                </a>
+                <a class="card contact-card" href="https://www.linkedin.com/in/safa-hisham-695566320/" target="_blank" rel="noopener">
+                    <span class="contact-label">LinkedIn</span>
+                    <span class="contact-value">Safa Hisham</span>
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Safa Hisham. Built with HTML &amp; CSS.</p>
+    </footer>
+
+</body>
+</html>
